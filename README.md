@@ -83,9 +83,11 @@ A fast marketing site with a page for every area covered, plus a three-step onli
 | ![Area page](shark/3-area-page.jpg) | ![Booking step 1](shark/4-booking-1.jpg) |
 | ![Booking step 2](shark/5-booking-2.jpg) | ![Booking step 3](shark/6-booking-3.jpg) |
 
-| Mobile | |
-|---|---|
-| ![Home on mobile](shark/7-home-mobile.jpg) | ![Booking on mobile](shark/8-booking-mobile.jpg) |
+<p align="center">
+  <img src="shark/7-home-mobile.jpg" width="260" alt="Home on mobile">
+  &nbsp;&nbsp;
+  <img src="shark/8-booking-mobile.jpg" width="260" alt="Booking on mobile">
+</p>
 
 ---
 
@@ -108,9 +110,9 @@ Customers order fresh prep (pastes, masala bases, marinated meat) the night befo
 | ![Store home](preppal/1-store-home.jpg) | ![Product](preppal/2-product.jpg) |
 | ![Checkout](preppal/3-checkout.jpg) | ![Admin delivery board](preppal/5-admin-orders.jpg) |
 
-| Mobile |
-|---|
-| <img src="preppal/4-store-mobile.jpg" width="300" alt="Store on mobile"> |
+<p align="center">
+  <img src="preppal/4-store-mobile.jpg" width="260" alt="Store on mobile">
+</p>
 
 ---
 
@@ -127,10 +129,15 @@ A bilingual (English and Arabic) site for families in the UK, US and Europe, wit
 
 `React` `TypeScript` `Vite` `Tailwind CSS` `Vitest`
 
+![Home](mualim/1-home.jpg)
+
 | | |
 |---|---|
-| ![Home](mualim/1-home.jpg) | ![Courses](mualim/2-courses.jpg) |
-| ![Booking](mualim/3-booking.jpg) | ![Home on mobile](mualim/4-home-mobile.jpg) |
+| ![Courses](mualim/2-courses.jpg) | ![Booking](mualim/3-booking.jpg) |
+
+<p align="center">
+  <img src="mualim/4-home-mobile.jpg" width="260" alt="Home on mobile">
+</p>
 
 ---
 
